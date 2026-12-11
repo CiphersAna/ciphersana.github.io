@@ -55,6 +55,7 @@ h2 span { font: italic 1.15rem var(--serif); color: var(--muted); }
 .year li:not(:last-child) { border-bottom: 1px solid var(--line); }
 .venue { font-size: .94rem; color: var(--muted); line-height: 1.55; margin: 0; }
 .venue span { font-weight: 600; color: var(--green); }
+.rank { display: inline-block; margin-inline-start: .3em; padding: .05em .5em; border-radius: 3px; color: var(--green); background: #e9efe7; font-size: .875rem; text-decoration: none; }
 h4 { font: 500 clamp(1.22rem, 2vw, 1.65rem)/1.32 var(--serif); margin: .45rem 0 .6rem; letter-spacing: -.018em; }
 h4 a { text-decoration: none; }
 .authors, .translation { margin: .35rem 0 0; color: var(--muted); line-height: 1.65; }
